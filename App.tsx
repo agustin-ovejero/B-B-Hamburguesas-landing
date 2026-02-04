@@ -636,7 +636,7 @@ export default function App() {
         </div>
 
         <div className="max-w-7xl mx-auto px-6 pt-12 border-t border-white/5 text-center text-gray-600 text-[10px] uppercase tracking-[0.3em]">
-          &copy; {new Date().getFullYear()} B&B Hamburguesas. Diseñado con pasión. Todos los derechos reservados.
+          &copy; {new Date().getFullYear()} B&B Hamburguesas. Diseñado con pasión. Todos los derechos reservados a FolKode.
         </div>
       </footer>
     </div>
