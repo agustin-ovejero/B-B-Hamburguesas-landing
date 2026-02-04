@@ -34,8 +34,8 @@ export const MENU_ITEMS: Product[] = [
     description: 'Sabor vegetal intenso con textura sorprendente. 100% libre de carne.',
     ingredients: ['Medallón de lentejas y quinoa', 'Palta fresca', 'Cebolla morada', 'Rúcula', 'Alioli de hierbas', 'Pan integral de semillas'],
     price: 8900,
-    category: 'veggie',
-    image: 'https://images.unsplash.com/photo-1584948197072-c518217b1fd5?q=80&w=1000&auto=format&fit=crop',
+    category: 'veggie', 
+    image: 'https://www.cocinavital.mx/wp-content/uploads/2018/03/hamburguesa-vegana.jpg',
     isStar: true,
   },
   {
@@ -54,7 +54,7 @@ export const MENU_ITEMS: Product[] = [
     ingredients: ['Jamón crudo serrano', 'Salame tipo Milán', 'Queso Gouda', 'Aceitunas rellenas', 'Dips de berenjena', 'Focaccia artesanal'],
     price: 18500,
     category: 'picadas',
-    image: 'https://images.unsplash.com/photo-1626078436894-467243914ca2?q=80&w=1000&auto=format&fit=crop',
+    image: 'https://picadamix.com.ar/wp-content/uploads/2021/04/picada_gourmet.jpg',
   },
   {
     id: 'p1',
